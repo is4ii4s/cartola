@@ -1,0 +1,252 @@
+posicao,nome,status,preco,confronto
+MEI,Arrascaeta,Provável,18.76,INT x FLA
+MEI,Neymar,Provável,14.92,SAN x VAS
+MEI,Barreal,Provável,10.65,SAN x VAS
+ATA,Hulk,Provável,14.20,CAM x GRE
+ATA,Guilherme,Provável,11.70,SAN x VAS
+ATA,Samuel Lino,Provável,17.42,INT x FLA
+ATA,Luciano,Provável,9.27,SPT x SAO
+ATA,Renato Kayzer,Provável,9.20,VIT x JUV
+ATA,Romarinho,Provável,8.40,VIT x JUV
+ATA,Rony,Provável,10.92,CAM x GRE
+ATA,Rayan,Provável,8.54,SAN x VAS
+LAT,Souza,Provável,7.88,SAN x VAS
+ATA,Tiquinho Soares,Dúvida,7.99,SAN x VAS
+ATA,Pedro,Provável,15.37,INT x FLA
+ZAG,Ferraresi,Provável,10.48,SPT x SAO
+GOL,Lucas Arcanjo,Provável,7.72,VIT x JUV
+ATA,Cuello,Provável,8.86,CAM x GRE
+LAT,Paulo Henrique,Dúvida,12.44,SAN x VAS
+ATA,Kaio Jorge,Provável,15.12,MIR x CRU
+LAT,Natanael,Provável,8.60,CAM x GRE
+MEI,Baralhas,Provável,7.24,VIT x JUV
+LAT,Enzo Díaz,Provável,9.30,SPT x SAO
+ATA,Keno,Provável,7.52,FLU x FOR
+GOL,Gabriel Brazão,Provável,6.94,SAN x VAS
+TÉC,Fábio Carille,Provável,8.30,VIT x JUV
+MEI,Garro,Provável,14.82,COR x BAH
+LAT,Renê,Provável,9.39,FLU x FOR
+LAT,William,Dúvida,15.63,MIR x CRU
+MEI,Matheus Pereira,Provável,14.24,MIR x CRU
+LAT,Matheuzinho,Provável,11.74,COR x BAH
+ATA,Derik Lacerda,Provável,7.59,SPT x SAO
+LAT,Guilherme Arana,Provável,9.28,CAM x GRE
+LAT,Matheus Bidu,Provável,9.85,COR x BAH
+LAT,Lucas Ramon,Provável,9.64,MIR x CRU
+LAT,Samuel Xavier,Provável,9.17,FLU x FOR
+ATA,Vitor Roque,Provável,11.65,BOT x PAL
+LAT,Diego,Provável,9.50,CEA x RBB
+TÉC,Cleber Xavier,Provável,10.21,SAN x VAS
+ATA,Ademir,Provável,6.15,COR x BAH
+ATA,Galeano,Provável,6.35,CEA x RBB
+ATA,Cano,Provável,11.31,FLU x FOR
+ATA,Pedro Raul,Provável,8.09,CEA x RBB
+GOL,Everson,Provável,9.55,CAM x GRE
+LAT,Reinaldo,Provável,9.78,MIR x CRU
+ATA,Plata,Provável,8.35,INT x FLA
+LAT,Mayke,Provável,7.40,SAN x VAS
+LAT,Bernabéi,Provável,13.41,INT x FLA
+LAT,Igor Cariús,Provável,8.46,SPT x SAO
+ATA,Lucas Barbosa,Provável,8.42,CEA x RBB
+LAT,Vitinho,Provável,10.63,BOT x PAL
+LAT,Ayrton Lucas,Provável,10.72,INT x FLA
+LAT,Claudinho,Provável,4.89,VIT x JUV
+ZAG,Edu,Provável,4.76,VIT x JUV
+TÉC,Davide Ancelotti,Provável,13.07,BOT x PAL
+ATA,Pedro Henrique,Provável,7.28,CEA x RBB
+LAT,Matheus Bahia,Provável,7.98,CEA x RBB
+LAT,Maykon,Provável,4.06,VIT x JUV
+ATA,Marinho,Provável,7.01,FLU x FOR
+MEI,Gustavo Scarpa,Provável,9.80,CAM x GRE
+TÉC,Cuca,Provável,10.13,CAM x GRE
+GOL,Walter,Provável,10.69,MIR x CRU
+GOL,Fábio,Provável,8.48,FLU x FOR
+ZAG,Lyanco,Provável,8.86,CAM x GRE
+ATA,Osvaldo,Provável,3.97,VIT x JUV
+LAT,Marçal,Provável,11.46,BOT x PAL
+TÉC,Filipe Luís,Provável,12.78,INT x FLA
+LAT,Piquerez,Provável,12.13,BOT x PAL
+ATA,José López,Provável,9.88,BOT x PAL
+TÉC,Renato Gaúcho,Provável,9.74,FLU x FOR
+GOL,Rossi,Provável,9.77,INT x FLA
+GOL,Rafael,Provável,9.73,SPT x SAO
+GOL,Hugo Souza,Provável,7.63,COR x BAH
+ATA,André Silva,Dúvida,7.34,SPT x SAO
+GOL,John Victor,Provável,11.23,BOT x PAL
+MEI,Philippe Coutinho,Provável,9.54,SAN x VAS
+LAT,Matheus Alexandre,Provável,5.69,SPT x SAO
+ATA,Canobbio,Provável,6.20,FLU x FOR
+LAT,Fabiano Souza,Provável,6.56,CEA x RBB
+TÉC,Hernán Crespo,Provável,11.49,SPT x SAO
+ATA,Arthur Cabral,Provável,14.55,BOT x PAL
+GOL,Rochet,Provável,10.87,INT x FLA
+LAT,Marcelo Hermes,Provável,7.65,VIT x JUV
+GOL,Cássio,Provável,9.27,MIR x CRU
+MEI,Bobadilla,Provável,6.81,SPT x SAO
+LAT,Giay,Provável,9.04,BOT x PAL
+ATA,Francisco da Costa,Provável,9.43,MIR x CRU
+ZAG,Thiago Santos,Provável,6.48,FLU x FOR
+GOL,Léo,Provável,7.12,SAN x VAS
+ZAG,Luisão,Dúvida,5.75,SAN x VAS
+ATA,Edson Carioca,Provável,6.83,MIR x CRU
+LAT,Luciano Juba,Provável,10.53,COR x BAH
+LAT,Gilberto,Dúvida,7.79,COR x BAH
+ZAG,Léo Ortiz,Provável,7.49,INT x FLA
+GOL,Bruno Ferreira,Provável,5.09,CEA x RBB
+ATA,Artur,Provável,8.86,BOT x PAL
+TÉC,Leonardo Jardim,Provável,10.57,MIR x CRU
+GOL,Gabriel,Provável,6.12,SPT x SAO
+TÉC,Léo Condé,Provável,7.98,CEA x RBB
+LAT,Alex Telles,Provável,11.73,BOT x PAL
+ZAG,Alexander Barboza,Provável,10.08,BOT x PAL
+GOL,Ronaldo,Provável,5.29,COR x BAH
+MEI,Saúl Ñíguez,Dúvida,11.72,INT x FLA
+ATA,Bill,Provável,9.37,VIT x JUV
+ATA,Ferreira,Dúvida,9.18,SPT x SAO
+MEI,Jean Lucas,Provável,5.98,COR x BAH
+GOL,Jandrei,Provável,5.00,VIT x JUV
+GOL,Jandrei,Provável,5.00,VIT x JUV
+GOL,Tiago Volpi,Provável,6.72,CAM x GRE
+ATA,Alysson,Provável,5.45,CAM x GRE
+ATA,Carlos Vinícius,Provável,9.13,CAM x GRE
+ZAG,Lucas Halter,Provável,3.96,VIT x JUV
+MEI,Savarino,Provável,10.32,BOT x PAL
+MEI,Álvaro Montoro,Provável,9.03,BOT x PAL
+ATA,Nuno Moreira,Provável,7.39,SAN x VAS
+GOL,Helton Leite,Provável,6.00,FLU x FOR
+ZAG,Villalba,Provável,8.20,MIR x CRU
+MEI,Luis Mandaca,Provável,7.27,VIT x JUV
+ATA,Talles Magno,Provável,6.30,COR x BAH
+LAT,Santiago Arias,Dúvida,7.38,COR x BAH
+ATA,Cristian Olivera,Dúvida,9.21,CAM x GRE
+ZAG,Junior Alonso,Provável,6.32,CAM x GRE
+GOL,Cleiton,Provável,7.41,CEA x RBB
+ZAG,Victor Gabriel,Provável,9.97,INT x FLA
+MEI,Gabriel Menino,Provável,6.77,CAM x GRE
+TÉC,Dorival Júnior,Provável,9.93,COR x BAH
+LAT,Puma Rodríguez,Dúvida,4.88,SAN x VAS
+LAT,Kauã Prates,Provável,2.72,MIR x CRU
+LAT,Cédric Soares,Provável,6.75,SPT x SAO
+ZAG,Luan Peres,Dúvida,4.60,SAN x VAS
+TÉC,Rogério Ceni,Provável,9.06,COR x BAH
+MEI,Matheusinho,Provável,8.75,SPT x SAO
+ZAG,Fabrício Bruno,Provável,9.72,MIR x CRU
+TÉC,Abel Ferreira,Provável,12.20,BOT x PAL
+ATA,Borré,Provável,10.07,INT x FLA
+ATA,Léo Pereira,Provável,5.54,SPT x SAO
+ZAG,Gil,Provável,4.94,SAN x VAS
+MEI,Gabriel Bontempo,Provável,5.91,SAN x VAS
+MEI,Raniele,Provável,5.84,COR x BAH
+LAT,Lucas Piton,Provável,7.38,SAN x VAS
+LAT,Varela,Provável,7.61,INT x FLA
+LAT,Mancuso,Provável,6.82,FLU x FOR
+MEI,Lourenço,Provável,6.43,CEA x RBB
+ATA,Breno Lopes,Provável,6.63,FLU x FOR
+MEI,Lima,Provável,5.09,FLU x FOR
+TÉC,Roger Machado,Provável,10.22,INT x FLA
+TÉC,Rafael Guanaes,Provável,7.28,MIR x CRU
+TÉC,Daniel Paulista,Provável,8.64,SPT x SAO
+MEI,Zé Rafael,Dúvida,6.65,SAN x VAS
+ZAG,Willian Machado,Provável,4.97,CEA x RBB
+LAT,Guilherme,Provável,7.02,CEA x RBB
+MEI,Breno Bidon,Provável,7.97,COR x BAH
+MEI,Rivera,Provável,5.41,SPT x SAO
+MEI,Maurício,Provável,9.41,BOT x PAL
+MEI,Lucas Sasha,Provável,8.52,FLU x FOR
+MEI,Zé Lucas,Provável,5.32,SPT x SAO
+LAT,Alan Benítez,Provável,5.81,INT x FLA
+ATA,Willian José,Provável,7.55,COR x BAH
+GOL,Weverton,Provável,7.91,BOT x PAL
+LAT,Diogo Barbosa,Dúvida,7.58,FLU x FOR
+MEI,Ricardo Ryller,Provável,2.48,VIT x JUV
+ATA,Eduardo Sasha,Provável,7.39,CEA x RBB
+ATA,Negueba,Provável,4.50,MIR x CRU
+ZAG,Sabino,Provável,7.46,SPT x SAO
+ATA,Deyverson,Provável,5.69,FLU x FOR
+MEI,Jhonatan,Provável,8.29,CEA x RBB
+ATA,David,Provável,5.80,SAN x VAS
+ZAG,Gustavo Henrique,Provável,6.86,COR x BAH
+ZAG,Léo Pereira,Provável,10.12,INT x FLA
+MEI,Lucas Lima,Provável,5.51,SPT x SAO
+TÉC,Fernando Diniz,Provável,9.21,SAN x VAS
+TÉC,Renato Paiva,Provável,8.88,FLU x FOR
+ZAG,Manoel,Provável,6.19,FLU x FOR
+MEI,Lucas Evangelista,Provável,6.70,BOT x PAL
+LAT,Nathan,Provável,4.60,CEA x RBB
+MEI,Villasanti,Provável,9.37,CAM x GRE
+TÉC,Mano Menezes,Provável,9.12,CAM x GRE
+MEI,Jadson,Provável,6.18,VIT x JUV
+ZAG,André Ramalho,Provável,5.77,COR x BAH
+ZAG,Rafael Thyere,Provável,6.94,SPT x SAO
+ATA,Ramón Sosa,Provável,6.49,BOT x PAL
+ATA,Ênio,Dúvida,4.47,VIT x JUV
+ZAG,Marllon,Provável,7.35,CEA x RBB
+TÉC,Fernando Seabra,Provável,8.97,CEA x RBB
+ZAG,Gustavo Gómez,Provável,9.61,BOT x PAL
+MEI,Rollheiser,Dúvida,5.81,SAN x VAS
+LAT,Esteves,Provável,4.65,CAM x GRE
+MEI,Gustavo Prado,Provável,5.31,INT x FLA
+MEI,Alisson,Provável,4.64,SPT x SAO
+MEI,Danilo,Provável,9.80,BOT x PAL
+TÉC,Thiago Carpini,Provável,6.90,VIT x JUV
+ATA,Pavón,Dúvida,5.38,CAM x GRE
+MEI,Franco,Provável,4.54,CAM x GRE
+MEI,Evertton Araújo,Provável,4.89,INT x FLA
+MEI,Danielzinho,Provável,5.30,MIR x CRU
+ZAG,Gastón Ávila,Provável,8.03,FLU x FOR
+MEI,Matheus Henrique,Provável,5.80,MIR x CRU
+MEI,Richardson,Provável,2.08,CEA x RBB
+ZAG,Ramon Menezes,Provável,7.52,SPT x SAO
+ZAG,Jonathan Jesus,Dúvida,4.95,MIR x CRU
+ATA,Wanderson,Provável,5.53,MIR x CRU
+MEI,Caio Alexandre,Provável,5.32,COR x BAH
+LAT,Reginaldo,Provável,4.09,VIT x JUV
+MEI,Bernal,Provável,2.87,FLU x FOR
+ATA,Gui Negão,Provável,1.53,COR x BAH
+MEI,Caíque,Provável,4.33,VIT x JUV
+ZAG,Murilo,Dúvida,7.72,BOT x PAL
+MEI,Ganso,Provável,5.93,FLU x FOR
+MEI,Neto Moura,Provável,4.59,MIR x CRU
+MEI,José Martínez,Provável,3.69,COR x BAH
+ATA,Enner Valencia,Provável,5.81,INT x FLA
+ZAG,Mauricio Lemos,Provável,5.20,SAN x VAS
+ZAG,Kuscevic,Provável,6.58,FLU x FOR
+ATA,Gabriel Veron,Provável,3.58,VIT x JUV
+MEI,Marcos Antônio,Provável,3.70,SPT x SAO
+MEI,Rincón,Dúvida,2.88,SAN x VAS
+LAT,Weverson,Dúvida,2.60,FLU x FOR
+ZAG,Wagner Leonardo,Provável,6.10,CAM x GRE
+MEI,Gabriel,Provável,5.36,CEA x RBB
+ZAG,Jemmes,Provável,4.65,MIR x CRU
+ZAG,Gabriel,Provável,4.66,MIR x CRU
+ATA,Vitinho,Provável,4.96,INT x FLA
+ZAG,Clayton Sampaio,Provável,4.44,INT x FLA
+MEI,Hugo Moura,Provável,5.90,SAN x VAS
+MEI,Bruno Henrique,Provável,6.28,INT x FLA
+MEI,Aníbal Moreno,Provável,4.82,BOT x PAL
+MEI,Lucas Silva,Provável,4.97,MIR x CRU
+MEI,Gabriel,Provável,6.44,MIR x CRU
+MEI,Marlon Freitas,Provável,5.66,BOT x PAL
+ZAG,Micael,Dúvida,4.18,BOT x PAL
+ATA,Laquintana,Dúvida,5.22,CEA x RBB
+ATA,Kayky,Provável,2.98,COR x BAH
+MEI,Allan,Dúvida,2.04,INT x FLA
+ZAG,Kannemann,Provável,5.47,CAM x GRE
+MEI,Dodi,Provável,4.31,CAM x GRE
+ZAG,Pedro Henrique,Provável,7.65,CEA x RBB
+MEI,Emmanuel Martínez,Provável,4.90,FLU x FOR
+ZAG,David Duarte,Provável,4.96,COR x BAH
+ZAG,Alan Franco,Provável,6.26,SPT x SAO
+ZAG,Gustavo Marques,Provável,4.64,CEA x RBB
+MEI,Walace,Provável,2.60,MIR x CRU
+MEI,Riquelme,Provável,2.78,CAM x GRE
+MEI,Camilo,Provável,3.77,CAM x GRE
+MEI,Lucca Prior,Provável,3.11,FLU x FOR
+ZAG,Santiago Mingo,Provável,4.31,COR x BAH
+ZAG,Abner,Provável,4.86,VIT x JUV
+ZAG,Lucas Freitas,Provável,4.19,SAN x VAS
+MEI,Nenê,Dúvida,4.32,VIT x JUV
+MEI,Eric Ramires,Provável,5.29,CEA x RBB
+MEI,Tchê Tchê,Provável,3.80,SAN x VAS
+MEI,Cauly,Provável,5.89,COR x BAH
+ZAG,Wilker Ángel,Provável,4.16,VIT x JUV
